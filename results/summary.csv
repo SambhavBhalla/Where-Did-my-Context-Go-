@@ -1,0 +1,2 @@
+seed,device,parameters,steps,train_seconds,final_val_loss,final_val_perplexity,generation_tokens_per_second
+42,cpu,826368,1500,258.60452010005247,1.9304086327552796,6.892326096419915,584.4424346033499

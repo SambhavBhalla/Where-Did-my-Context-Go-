@@ -1,0 +1,2 @@
+device,new_tokens,repeats,uncached_seconds,cached_seconds,uncached_tokens_per_second,cached_tokens_per_second,speedup
+cpu,64,5,0.12637664000503718,0.12981498001609,506.4227059482596,493.009358334974,0.9735135343345842
