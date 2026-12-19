@@ -58,23 +58,4 @@ corpus small enough for CPU experimentation; the model design will use plain
 PyTorch modules and operations. No pretrained model weights or Hugging Face
 model implementation will be used.
 
-## Requirements and future usage
 
-Python 3.10+ and PyTorch are planned. Install PyTorch using the command
-appropriate for your operating system and CPU/GPU from the
-[official PyTorch instructions](https://pytorch.org/get-started/locally/), then
-install this project's requirements:
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-Run the current tokenizer and dataset tests with:
-
-```bash
-python -m unittest discover -s tests
-```
-
-Training and generation commands will be documented here once those entry
-points are implemented. This is still an incomplete NanoGPT implementation;
-the model, training, and generation modules have not been built yet.
