@@ -2,8 +2,7 @@
 
 A small, educational GPT implementation built directly with PyTorch. The goal
 is to make each part of a decoder-only Transformer understandable, testable,
-and easy to explain in a technical interview—not to wrap or fine-tune a
-Hugging Face GPT model.
+and easy to explain
 
 The project is being built incrementally. The character tokenizer and
 train/validation sequence batching are implemented; model and training code
